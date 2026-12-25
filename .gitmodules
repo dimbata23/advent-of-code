@@ -1,3 +1,6 @@
 [submodule "aoc-2024"]
 	path = aoc-2024
 	url = https://github.com/dimbata23/aoc-2024
+[submodule "aoc-2026"]
+	path = aoc-2026
+	url = https://github.com/dimbata23/aoc-2026
